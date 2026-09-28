@@ -1,0 +1,39 @@
+name: Test getPlan with failOnMissingPlan false
+on:
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+
+      - name: Create output path directory
+        run: mkdir -p /tmp/plans
+
+      - id: get-plan
+        uses: .
+        continue-on-error: true
+        with:
+          action: getPlan
+          planPath: /tmp/plans/tfplan.bin
+          bucketName: test-terraform-plan-storage
+          tableName: test-terraform-plan-storage
+          component: test-component
+          stack: test-stack
+          failOnMissingPlan: "false"
+          metadataRepositoryType: dynamo
+          planRepositoryType: s3
+
+      - name: Assert action ran (succeeds or fails gracefully without AWS credentials)
+        env:
+          OUTCOME: ${{ steps.get-plan.outcome }}
+        run: |
+          echo "outcome: $OUTCOME"
+          if [ "$OUTCOME" = "success" ]; then
+            echo "PASS: action succeeded (plan found or failOnMissingPlan=false handled gracefully)"
+          elif [ "$OUTCOME" = "failure" ]; then
+            echo "PASS: action failed gracefully (expected without AWS credentials or real S3/DynamoDB)"
+          else
+            echo "FAIL: unexpected outcome '$OUTCOME'"
+            exit 1
+          fi

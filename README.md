@@ -6,10 +6,10 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 
 ## Versions
 
-| Version | Tag | Upstream commit |
-|---------|-----|-----------------|
-| 1.15.0 | [`1.15.0`](https://github.com/chainguard-actions/cloudposse-github-action-terraform-plan-storage/tree/1.15.0) | [`0b13c51`](https://github.com/cloudposse/github-action-terraform-plan-storage/commit/0b13c5198170a1636557f008e1737c662ed2eb86) |
-| v2.0.1 | [`v2.0.1`](https://github.com/chainguard-actions/cloudposse-github-action-terraform-plan-storage/tree/v2.0.1) | [`6217d24`](https://github.com/cloudposse/github-action-terraform-plan-storage/commit/6217d2438770b376d1087ecc186c2df1e4bf3553) |
+| Version | Tag | Upstream commit | Hardening report |
+|---------|-----|-----------------|------------------|
+| 1.15.0 | [`1.15.0`](https://github.com/chainguard-actions/cloudposse-github-action-terraform-plan-storage/tree/1.15.0) | [`0b13c51`](https://github.com/cloudposse/github-action-terraform-plan-storage/commit/0b13c5198170a1636557f008e1737c662ed2eb86) | [`HARDENING.md`](https://github.com/chainguard-actions/cloudposse-github-action-terraform-plan-storage/blob/1.15.0/HARDENING.md) |
+| v2.0.1 | [`v2.0.1`](https://github.com/chainguard-actions/cloudposse-github-action-terraform-plan-storage/tree/v2.0.1) | [`6217d24`](https://github.com/cloudposse/github-action-terraform-plan-storage/commit/6217d2438770b376d1087ecc186c2df1e4bf3553) | [`HARDENING.md`](https://github.com/chainguard-actions/cloudposse-github-action-terraform-plan-storage/blob/v2.0.1/HARDENING.md) |
 
 ## Privacy
 

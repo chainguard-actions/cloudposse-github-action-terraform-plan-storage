@@ -4,8 +4,13 @@
   "version": "1.15.0",
   "commit_sha": "0b13c5198170a1636557f008e1737c662ed2eb86",
   "url": "https://github.com/cloudposse/github-action-terraform-plan-storage",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/cloudposse/github-action-terraform-plan-storage/1.15.0/sha256-012c06dae28a804a2442997e49ce1531cb008fbf737606e16f1c9c245759f99a.tar.gz",
+    "sha256": "012c06dae28a804a2442997e49ce1531cb008fbf737606e16f1c9c245759f99a",
+    "size_bytes": 2721787
+  }
 }
